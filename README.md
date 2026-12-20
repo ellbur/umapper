@@ -1,7 +1,7 @@
 
 **umapper** is a modification to QMK for when you run up against the limits of QMK layouts.
 
-It implements [totalmapper](https://github.com/ellbur/totalmapper)-style layouts (any key as a modifier, absorbing modifiers) in keyboard firmware. Layouts are compiled to C with [umapper-layout-generation](https://github.com/ellbur/umapper-layout-generation).
+It implements [totalmapper](https://github.com/ellbur/totalmapper)-style layouts in keyboard firmware: any key as a modifier, absorbing modifiers (with `except_next`), `requires_fresh`, and keys that do not repeat. totalmapper's special repeat keys are not supported, since timed repeat events sent from the keyboard are not reliable; such keys just do not repeat. Layouts are compiled to C with [umapper-layout-generation](https://github.com/ellbur/umapper-layout-generation).
 
 ## Using it in a QMK keyboard
 

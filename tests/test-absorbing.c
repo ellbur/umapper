@@ -59,10 +59,11 @@ int main() {
   struct state state = { };
   
   test(&state, PRESSED, KC_LSFT, 1, (struct event[]) { { PRESSED, KC_LSFT } });
-  test(&state, PRESSED, KC_A, 1, (struct event[]) { { PRESSED, KC_A } });
-  test(&state, RELEASED, KC_A, 1, (struct event[]) { { RELEASED, KC_A } });
-  test(&state, PRESSED, KC_S, 2, (struct event[]) { { RELEASED, KC_LSFT }, { PRESSED, KC_O } });
-  test(&state, RELEASED, KC_S, 1, (struct event[]) { { RELEASED, KC_O } });
+  // super-dvorak letters do not repeat, so each is released at once
+  test(&state, PRESSED, KC_A, 2, (struct event[]) { { PRESSED, KC_A }, { RELEASED, KC_A } });
+  test(&state, RELEASED, KC_A, 0, (struct event[]) { });
+  test(&state, PRESSED, KC_S, 3, (struct event[]) { { RELEASED, KC_LSFT }, { PRESSED, KC_O }, { RELEASED, KC_O } });
+  test(&state, RELEASED, KC_S, 0, (struct event[]) { });
   test(&state, RELEASED, KC_LSFT, 0, (struct event[]) { });
 }
 
