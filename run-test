@@ -1,13 +1,18 @@
 #!/usr/bin/env rakudo
 
+# Builds and runs one test outside QMK. tests/qmk stands in for QMK's
+# keycodes.h. main.c and layout-definitions.c are the QMK glue and the
+# firmware's layout, so they are left out.
+
 sub MAIN($test-path) {
   my $here = $*PROGRAM.parent;
   my $test-file = $test-path.IO;
   my $base = S/\.<-[\.]>*$// with $test-file.basename;
-  my $bin = $here.add('bin').add($base);
-  my @common-sources = dir $here, test => /.*\.c$/;
+  my $bin-dir = $here.add('bin');
+  $bin-dir.mkdir;
+  my $bin = $bin-dir.add($base);
+  my @common-sources = dir $here, test => { /.*\.c$/ and $_ ne 'main.c' and $_ ne 'layout-definitions.c' };
   my @all-sources = [|@common-sources, $test-file];
-  run 'gcc', '-I', $here, '-D__flash=', '-std=c99', '-o', $bin, @all-sources;
-  run $bin;
+  run('gcc', '-I', $here, '-I', $here.add('tests').add('qmk'), '-std=c99', '-Wall', '-o', $bin, @all-sources) or exit 1;
+  run($bin) or exit 1;
 }
-

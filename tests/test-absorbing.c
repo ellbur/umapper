@@ -58,11 +58,11 @@ static void test(struct state *state, enum event_type t, key_code k, int num_sho
 int main() {
   struct state state = { };
   
-  test(&state, PRESSED, KC_LSHIFT, 1, (struct event[]) { { PRESSED, KC_LSHIFT } });
+  test(&state, PRESSED, KC_LSFT, 1, (struct event[]) { { PRESSED, KC_LSFT } });
   test(&state, PRESSED, KC_A, 1, (struct event[]) { { PRESSED, KC_A } });
   test(&state, RELEASED, KC_A, 1, (struct event[]) { { RELEASED, KC_A } });
-  test(&state, PRESSED, KC_S, 2, (struct event[]) { { RELEASED, KC_LSHIFT }, { PRESSED, KC_O } });
+  test(&state, PRESSED, KC_S, 2, (struct event[]) { { RELEASED, KC_LSFT }, { PRESSED, KC_O } });
   test(&state, RELEASED, KC_S, 1, (struct event[]) { { RELEASED, KC_O } });
-  test(&state, RELEASED, KC_LSHIFT, 0, (struct event[]) { });
+  test(&state, RELEASED, KC_LSFT, 0, (struct event[]) { });
 }
 

@@ -1,24 +1,10 @@
 #!/usr/bin/env rakudo
 
-my @lines = './keys.h'.IO.lines;
+# Prints the key_names table for debugging.c from the basic keycodes in
+# tests/qmk/keycodes.h (the same names and values as QMK's keycodes.h).
 
-my $in-enum = False;
-
-for @lines -> $line {
-  if not $in-enum {
-    if $line ~~ /.*typedef\senum.*/ {
-      $in-enum = True;
-    }
-  }
-  else {
-    if $line ~~ /^\}\skey_code\;$/ {
-      last;
-    }
-    else {
-      if $line ~~ /^\s*(\w+)\,.*/ -> (Str() $name) {
-        say "[$name] = \"$name\",";
-      }
-    }
+for 'tests/qmk/keycodes.h'.IO.lines -> $line {
+  if $line ~~ /^\s* (KC_\w+) \s* '=' \s* '0x' (<xdigit>+) ','/ -> ($name, $value) {
+    say "  [$name] = \"$name\"," if :16(~$value) < 0xE8;
   }
 }
-

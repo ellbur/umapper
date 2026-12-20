@@ -25,18 +25,18 @@ const __flash struct mapping our_mappings[] = {
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_GRAVE },
   // KC_Q  12  16
   { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = MOD1_MASK, .to_modifiers = 0, .to_action = KC_ESCAPE },
-  { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_SCOLON },
-  { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_SCOLON },
-  { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_SCOLON },
+  { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_SCLN },
+  { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_SCLN },
+  { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_SCLN },
   // KC_W  16  20
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_COMMA },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_COMMA },
-  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_LBRACKET },
+  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_LBRC },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_COMMA },
   // KC_E  20  24
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_DOT },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_DOT },
-  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_RBRACKET },
+  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_RBRC },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_DOT },
   // KC_R  24  30
   { .from_modifiers = MOD1_MASK|MOD2_MASK, .from_absorbing_modifiers = 0, .to_modifiers = RIGHT_ALT_MASK, .to_action = KC_P },
@@ -52,7 +52,7 @@ const __flash struct mapping our_mappings[] = {
   // KC_Y  33  37
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_F },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_F },
-  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_BSLASH },
+  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_BSLS },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_F },
   // KC_U  37  44
   { .from_modifiers = MOD4_MASK|MOD2_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_PGUP },
@@ -68,23 +68,23 @@ const __flash struct mapping our_mappings[] = {
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_C },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_C },
   { .from_modifiers = MOD4_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_UP },
-  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_RBRACKET },
+  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_RBRC },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_C },
   // KC_O  51  55
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_R },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_R },
-  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_LBRACKET },
+  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_LBRC },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_R },
   // KC_P  55  59
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_L },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_L },
-  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_BSLASH },
+  { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_BSLS },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_L },
-  // KC_LBRACKET  59  62
+  // KC_LBRC  59  62
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_SLASH },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_SLASH },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_GRAVE },
-  // KC_RBRACKET  62  65
+  // KC_RBRC  62  65
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_6 },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_6 },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_2 },
@@ -145,7 +145,7 @@ const __flash struct mapping our_mappings[] = {
   { .from_modifiers = MOD5_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_ALT_MASK, .to_action = KC_N },
   { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_SLASH },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_N },
-  // KC_SCOLON  113  122
+  // KC_SCLN  113  122
   { .from_modifiers = MOD1_MASK|MOD2_MASK, .from_absorbing_modifiers = 0, .to_modifiers = RIGHT_ALT_MASK, .to_action = KC_S },
   { .from_modifiers = MOD1_MASK|MOD3_MASK, .from_absorbing_modifiers = 0, .to_modifiers = RIGHT_ALT_MASK, .to_action = KC_S },
   { .from_modifiers = MOD4_MASK|MOD2_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_END },
@@ -160,7 +160,7 @@ const __flash struct mapping our_mappings[] = {
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_2 },
   { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_4 },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_MINUS },
-  // KC_BSLASH  126  129
+  // KC_BSLS  126  129
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_TAB },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = 0, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_TAB },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_TAB },
@@ -193,11 +193,11 @@ const __flash struct mapping our_mappings[] = {
   { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_1 },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_B },
   // KC_M  151  158
-  { .from_modifiers = MOD4_MASK|MOD2_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_PGDOWN },
-  { .from_modifiers = MOD4_MASK|MOD3_MASK, .from_absorbing_modifiers = 0, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_PGDOWN },
+  { .from_modifiers = MOD4_MASK|MOD2_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_PGDN },
+  { .from_modifiers = MOD4_MASK|MOD3_MASK, .from_absorbing_modifiers = 0, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_PGDN },
   { .from_modifiers = MOD2_MASK, .from_absorbing_modifiers = MOD2_MASK, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_M },
   { .from_modifiers = MOD3_MASK, .from_absorbing_modifiers = MOD3_MASK, .to_modifiers = RIGHT_SHIFT_MASK, .to_action = KC_M },
-  { .from_modifiers = MOD4_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_PGDOWN },
+  { .from_modifiers = MOD4_MASK, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_PGDN },
   { .from_modifiers = MOD1_MASK, .from_absorbing_modifiers = 0, .to_modifiers = LEFT_SHIFT_MASK, .to_action = KC_EQUAL },
   { .from_modifiers = 0, .from_absorbing_modifiers = 0, .to_modifiers = 0, .to_action = KC_M },
   // KC_COMMA  158  165
@@ -226,10 +226,10 @@ const __flash struct mapping our_mappings[] = {
 const __flash struct key_definition our_key_definitions[] = {
   [KC_TAB] = { modifier_key_style, .modifier_key = { MOD4_MASK, 0 } },
   [KC_GRAVE] = { modifier_key_style, .modifier_key = { MOD6_MASK, LEFT_META_MASK } },
-  [KC_LSHIFT] = { modifier_key_style, .modifier_key = { MOD2_MASK, LEFT_SHIFT_MASK } },
-  [KC_RSHIFT] = { modifier_key_style, .modifier_key = { MOD3_MASK, RIGHT_SHIFT_MASK } },
+  [KC_LSFT] = { modifier_key_style, .modifier_key = { MOD2_MASK, LEFT_SHIFT_MASK } },
+  [KC_RSFT] = { modifier_key_style, .modifier_key = { MOD3_MASK, RIGHT_SHIFT_MASK } },
   [KC_LALT] = { modifier_key_style, .modifier_key = { MOD5_MASK, LEFT_ALT_MASK } },
-  [KC_CAPSLOCK] = { modifier_key_style, .modifier_key = { MOD1_MASK, 0 } },
+  [KC_CAPS] = { modifier_key_style, .modifier_key = { MOD1_MASK, 0 } },
   [KC_RALT] = { modifier_key_style, .modifier_key = { MOD1_MASK, 0 } },
   [KC_LGUI] = { modifier_key_style, .modifier_key = { MOD1_MASK, 0 } },
 
@@ -255,8 +255,8 @@ const __flash struct key_definition our_key_definitions[] = {
   [KC_I] = { action_key_style, .action_key = { .mappings_start = 44, .mappings_end = 51 } },
   [KC_O] = { action_key_style, .action_key = { .mappings_start = 51, .mappings_end = 55 } },
   [KC_P] = { action_key_style, .action_key = { .mappings_start = 55, .mappings_end = 59 } },
-  [KC_LBRACKET] = { action_key_style, .action_key = { .mappings_start = 59, .mappings_end = 62 } },
-  [KC_RBRACKET] = { action_key_style, .action_key = { .mappings_start = 62, .mappings_end = 65 } },
+  [KC_LBRC] = { action_key_style, .action_key = { .mappings_start = 59, .mappings_end = 62 } },
+  [KC_RBRC] = { action_key_style, .action_key = { .mappings_start = 62, .mappings_end = 65 } },
   [KC_A] = { action_key_style, .action_key = { .mappings_start = 65, .mappings_end = 68 } },
   [KC_S] = { action_key_style, .action_key = { .mappings_start = 68, .mappings_end = 71 } },
   [KC_D] = { action_key_style, .action_key = { .mappings_start = 71, .mappings_end = 74 } },
@@ -266,9 +266,9 @@ const __flash struct key_definition our_key_definitions[] = {
   [KC_J] = { action_key_style, .action_key = { .mappings_start = 88, .mappings_end = 97 } },
   [KC_K] = { action_key_style, .action_key = { .mappings_start = 97, .mappings_end = 104 } },
   [KC_L] = { action_key_style, .action_key = { .mappings_start = 104, .mappings_end = 113 } },
-  [KC_SCOLON] = { action_key_style, .action_key = { .mappings_start = 113, .mappings_end = 122 } },
+  [KC_SCLN] = { action_key_style, .action_key = { .mappings_start = 113, .mappings_end = 122 } },
   [KC_QUOTE] = { action_key_style, .action_key = { .mappings_start = 122, .mappings_end = 126 } },
-  [KC_BSLASH] = { action_key_style, .action_key = { .mappings_start = 126, .mappings_end = 129 } },
+  [KC_BSLS] = { action_key_style, .action_key = { .mappings_start = 126, .mappings_end = 129 } },
   [KC_Z] = { action_key_style, .action_key = { .mappings_start = 129, .mappings_end = 132 } },
   [KC_X] = { action_key_style, .action_key = { .mappings_start = 132, .mappings_end = 135 } },
   [KC_C] = { action_key_style, .action_key = { .mappings_start = 135, .mappings_end = 138 } },
