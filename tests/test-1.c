@@ -23,7 +23,7 @@ static const struct key_definition our_key_definitions[] = {
   [KC_B] = { action_key_style, .action_key = { .mappings_start = 2, .mappings_end = 4 } },
   [KC_C] = { action_key_style, .action_key = { .mappings_start = 4, .mappings_end = 6 } },
   [KC_D] = { action_key_style, .action_key = { .mappings_start = 6, .mappings_end = 7 } },
-  [KC_LSHIFT] = { modifier_key_style, .modifier_key = { MOD1_MASK, LEFT_SHIFT_MASK } },
+  [KC_LSFT] = { modifier_key_style, .modifier_key = { MOD1_MASK, LEFT_SHIFT_MASK } },
 };
 
 static const struct layout our_layout = {
@@ -62,21 +62,21 @@ int main() {
   struct state state = { };
   
   test(&state, PRESSED, KC_A);
-  test(&state, PRESSED, KC_LSHIFT);
+  test(&state, PRESSED, KC_LSFT);
   test(&state, PRESSED, KC_B);
-  test(&state, RELEASED, KC_LSHIFT);
+  test(&state, RELEASED, KC_LSFT);
   test(&state, RELEASED, KC_B);
   test(&state, RELEASED, KC_A);
   test(&state, PRESSED, KC_D);
   test(&state, PRESSED, KC_C);
   test(&state, RELEASED, KC_C);
-  test(&state, PRESSED, KC_LSHIFT);
+  test(&state, PRESSED, KC_LSFT);
   test(&state, PRESSED, KC_C);
   test(&state, PRESSED, KC_B);
   test(&state, RELEASED, KC_C);
   test(&state, RELEASED, KC_B);
-  test(&state, RELEASED, KC_LSHIFT);
-  test(&state, PRESSED, KC_LSHIFT);
+  test(&state, RELEASED, KC_LSFT);
+  test(&state, PRESSED, KC_LSFT);
   test(&state, PRESSED, KC_C);
   test(&state, RELEASED, KC_C);
   test(&state, PRESSED, KC_C);

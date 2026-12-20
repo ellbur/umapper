@@ -69,7 +69,8 @@ static void test(struct state *state, enum event_type t, key_code k, int num_sho
 int main() {
   struct state state = { };
   
-  test(&state, PRESSED, KC_A, 2, (struct event[]) { { PRESSED, KC_LSHIFT }, { PRESSED, KC_C } });
-  test(&state, PRESSED, KC_B, 2, (struct event[]) { { RELEASED, KC_LSHIFT }, { PRESSED, KC_D } });
+  test(&state, PRESSED, KC_A, 2, (struct event[]) { { PRESSED, KC_LSFT }, { PRESSED, KC_C } });
+  // The held action (Shift+C) is released before the new one starts.
+  test(&state, PRESSED, KC_B, 3, (struct event[]) { { RELEASED, KC_LSFT }, { RELEASED, KC_C }, { PRESSED, KC_D } });
 }
 

@@ -46,25 +46,25 @@ int main() {
   printf("\n\n");
   
   printf("== Pressing Shift + S ==\n");
-  test(&state, PRESSED, KC_LSHIFT);
+  test(&state, PRESSED, KC_LSFT);
   test(&state, PRESSED, KC_S);
   test(&state, RELEASED, KC_S);
-  test(&state, RELEASED, KC_LSHIFT);
+  test(&state, RELEASED, KC_LSFT);
   printf("\n\n");
   
   printf("== Pressing Caps + L ==\n");
-  test(&state, PRESSED, KC_CAPSLOCK);
+  test(&state, PRESSED, KC_CAPS);
   test(&state, PRESSED, KC_L);
   test(&state, RELEASED, KC_L);
-  test(&state, RELEASED, KC_CAPSLOCK);
+  test(&state, RELEASED, KC_CAPS);
   printf("\n\n");
   
   printf("== Pressing Shift + Tab + L ==\n");
-  test(&state, PRESSED, KC_RSHIFT);
+  test(&state, PRESSED, KC_RSFT);
   test(&state, PRESSED, KC_TAB);
   test(&state, PRESSED, KC_L);
   test(&state, RELEASED, KC_L);
-  test(&state, RELEASED, KC_RSHIFT);
+  test(&state, RELEASED, KC_RSFT);
   test(&state, PRESSED, KC_TAB);
   printf("\n\n");
 }

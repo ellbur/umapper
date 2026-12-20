@@ -13,7 +13,7 @@ static const struct mapping our_mappings[] = {
 
 static const struct key_definition our_key_definitions[] = {
   [KC_A] = { action_key_style, .action_key = { .mappings_start = 0, .mappings_end = 2 } },
-  [KC_LSHIFT] = { modifier_key_style, .modifier_key = { MOD1_MASK, LEFT_SHIFT_MASK } },
+  [KC_LSFT] = { modifier_key_style, .modifier_key = { MOD1_MASK, LEFT_SHIFT_MASK } },
 };
 
 static const struct layout our_layout = {
@@ -68,7 +68,7 @@ static void test(struct state *state, enum event_type t, key_code k, int num_sho
 int main() {
   struct state state = { };
   
-  test(&state, PRESSED, KC_LSHIFT, 1, (struct event[]) { { PRESSED, KC_LSHIFT } });
-  test(&state, PRESSED, KC_A, 2, (struct event[]) { { RELEASED, KC_LSHIFT }, { PRESSED, KC_D } });
+  test(&state, PRESSED, KC_LSFT, 1, (struct event[]) { { PRESSED, KC_LSFT } });
+  test(&state, PRESSED, KC_A, 2, (struct event[]) { { RELEASED, KC_LSFT }, { PRESSED, KC_D } });
 }
 

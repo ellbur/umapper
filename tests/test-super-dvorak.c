@@ -58,12 +58,12 @@ static void test(struct state *state, enum event_type t, key_code k, int num_sho
 int main() {
   struct state state = { };
   
-  test(&state, PRESSED, KC_SCOLON, 1, (struct event[]) { { PRESSED, KC_S } });
-  test(&state, RELEASED, KC_SCOLON, 1, (struct event[]) { { RELEASED, KC_S } });
-  test(&state, PRESSED, KC_LSHIFT, 1, (struct event[]) { { PRESSED, KC_LSHIFT } });
-  test(&state, PRESSED, KC_CAPSLOCK, 0, (struct event[]) { });
-  test(&state, PRESSED, KC_SCOLON, 3, (struct event[]) { { RELEASED, KC_LSHIFT }, { PRESSED, KC_RALT }, { PRESSED, KC_S } });
-  test(&state, RELEASED, KC_SCOLON, 2, (struct event[]) { { RELEASED, KC_S }, { RELEASED, KC_RALT } });
-  test(&state, RELEASED, KC_LSHIFT, 0, (struct event[]) { });
+  test(&state, PRESSED, KC_SCLN, 1, (struct event[]) { { PRESSED, KC_S } });
+  test(&state, RELEASED, KC_SCLN, 1, (struct event[]) { { RELEASED, KC_S } });
+  test(&state, PRESSED, KC_LSFT, 1, (struct event[]) { { PRESSED, KC_LSFT } });
+  test(&state, PRESSED, KC_CAPS, 0, (struct event[]) { });
+  test(&state, PRESSED, KC_SCLN, 3, (struct event[]) { { RELEASED, KC_LSFT }, { PRESSED, KC_RALT }, { PRESSED, KC_S } });
+  test(&state, RELEASED, KC_SCLN, 2, (struct event[]) { { RELEASED, KC_S }, { RELEASED, KC_RALT } });
+  test(&state, RELEASED, KC_LSFT, 0, (struct event[]) { });
 }
 
